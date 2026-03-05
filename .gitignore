@@ -1,0 +1,18 @@
+# Output files
+*.pdf
+
+# Temp screenshots directory
+_tmp_screenshots/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Claude
+.claude/
